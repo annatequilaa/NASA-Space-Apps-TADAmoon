@@ -1,6 +1,10 @@
-TADAmoon
-Summary
+# TADAmoon
+
+
+## Summary
+
 TADAmoon is a visualization tool that aims to support agile mission planning while bringing lunar exploration closer to the public. We have developed an intuitive, highly visual web app that prioritizes swift scenario comparison for different lunar landing sites based on their power generation potential and direct-to-Earth communication windows. Existing tools often feature overly complex interfaces that slow down decision-making and fragment critical data across multiple platforms. To solve this, we developed a unified, intuitive dashboard using NASA data that prioritizes efficiency and rapid comparison without compromising technical accuracy. Our design bridges the gap between technical precision and public accessibility, making lunar exploration more approachable without losing the depth needed for substantial mission planning.
+
 Project Demonstration
 https://drive.google.com/file/d/1UCwMOHn2d_QSkG51f9LmLyEn4MWPnYRz/view?usp=sharing
 Project
